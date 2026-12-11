@@ -11,7 +11,9 @@ Roxygen: list(markdown = TRUE)
 Imports:
     dplyr,
     ggplot2,
+    lubridate,
     readr,
+    stringr,
     tidyr
 Suggests:
     devtools,
