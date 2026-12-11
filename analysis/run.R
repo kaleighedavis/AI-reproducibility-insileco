@@ -14,6 +14,11 @@ download_data(
 
 
 # 2. Clean the occurrences
+occurrences_cleaned <- clean_occurrences(
+
+  path = "data-raw/occurrences.csv"
+
+)
 
 
 # 3. Analyse
